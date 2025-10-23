@@ -1,0 +1,239 @@
+ticker,chinese_name,market,category
+AAPL,苹果,US,stock
+MSFT,微软,US,stock
+AMZN,亚马逊,US,stock
+META,Meta,US,stock
+NVDA,英伟达,US,stock
+NFLX,奈飞,US,stock
+AMD,超威半导体,US,stock
+INTC,英特尔,US,stock
+CRM,赛富时,US,stock
+ORCL,甲骨文,US,stock
+ADBE,奥多比,US,stock
+PYPL,贝宝,US,stock
+DIS,迪士尼,US,stock
+V,Visa,US,stock
+MA,万事达,US,stock
+JPM,摩根大通,US,stock
+JNJ,强生,US,stock
+PG,宝洁,US,stock
+UNH,联合健康,US,stock
+HD,家得宝,US,stock
+BAC,美国银行,US,stock
+XOM,埃克森美孚,US,stock
+CVX,雪佛龙,US,stock
+KO,可口可乐,US,stock
+PEP,百事可乐,US,stock
+WMT,沃尔玛,US,stock
+MRK,默沙东,US,stock
+ABBV,艾伯维公司,US,stock
+LLY,礼来,US,stock
+COST,好市多,US,stock
+AVGO,博通,US,stock
+TMO,赛默飞世尔,US,stock
+ACN,埃森哲,US,stock
+NKE,耐克,US,stock
+DHR,丹纳赫,US,stock
+VZ,威瑞森,US,stock
+NEE,新纪元能源,US,stock
+CMCSA,康卡斯特,US,stock
+PM,菲利普莫里斯,US,stock
+ABT,雅培,US,stock
+COP,康菲石油,US,stock
+TXN,德州仪器,US,stock
+RTX,雷神技术,US,stock
+HON,霍尼韦尔,US,stock
+QCOM,高通,US,stock
+UPS,联合包裹,US,stock
+LOW,劳氏,US,stock
+IBM,IBM,US,stock
+MDT,美敦力,US,stock
+CAT,卡特彼勒,US,stock
+GS,高盛,US,stock
+SPGI,标普全球,US,stock
+AXP,美国运通,US,stock
+BLK,贝莱德,US,stock
+DE,迪尔,US,stock
+BKNG,Booking,US,stock
+MMM,3M,US,stock
+ELV,Elevance Health,US,stock
+SYK,史赛克,US,stock
+ADP,自动数据处理,US,stock
+GILD,吉利德科学,US,stock
+CVS,CVS Health,US,stock
+TJX,TJX,US,stock
+AMT,美国电塔,US,stock
+BDX,BD,US,stock
+VRTX,Vertex制药,US,stock
+SBUX,星巴克,US,stock
+TMUS,T-Mobile,US,stock
+ZTS,硕腾,US,stock
+GE,通用电气,US,stock
+MO,奥驰亚,US,stock
+ISRG,直觉外科公司,US,stock
+CI,信诺,US,stock
+PLD,安博,US,stock
+SO,南方公司,US,stock
+DUK,杜克能源,US,stock
+BSX,波士顿科学,US,stock
+AON,怡安,US,stock
+SHW,宣伟公司,US,stock
+NOW,ServiceNow,US,stock
+WM,废物管理,US,stock
+REGN,再生元,US,stock
+CL,高露洁,US,stock
+ETN,伊顿,US,stock
+ITW,伊利诺伊工具,US,stock
+EOG,EOG能源,US,stock
+PGR,前进保险,US,stock
+APD,空气化工,US,stock
+COF,第一资本,US,stock
+FIS,富达国际信息,US,stock
+CME,芝商所,US,stock
+FCX,自由港,US,stock
+EMR,艾默生,US,stock
+USB,美国合众银行,US,stock
+NSC,诺福克南方,US,stock
+GD,通用动力,US,stock
+TGT,塔吉特,US,stock
+PSA,公共存储,US,stock
+GM,通用汽车,US,stock
+F,福特,US,stock
+RIVN,Rivian Automotive,US,stock
+LCID,Lucid,US,stock
+ABNB,爱彼迎,US,stock
+ACHR,Archer Aviation,US,stock
+ADI,亚德诺,US,stock
+ALNY,阿里拉姆制药,US,stock
+AMGN,安进,US,stock
+APLD,Applied Digital,US,stock
+APO,阿波罗全球管理,US,stock
+AQMS,Aqua Metals,US,stock
+ARM,Arm Holdings,US,stock
+ASTS,AST SpaceMobile,US,stock
+BABA,阿里巴巴,US,stock
+BBAI,BigBear.ai Holdings,US,stock
+BE,Bloom Energy,US,stock
+BIDU,百度,US,stock
+BITF,Bitfarms,US,stock
+BMY,施贵宝,US,stock
+BX,黑石,US,stock
+CCJ,Cameco,US,stock
+CEG,Constellation Energy,US,stock
+CIFR,Cipher Mining,US,stock
+CLF,克利夫兰克里夫,US,stock
+CLSK,CleanSpark,US,stock
+CRML,Critical Metals,US,stock
+CSCO,思科,US,stock
+DAL,达美航空,US,stock
+DELL,戴尔科技,US,stock
+DLTR,美元树公司,US,stock
+DPZ,达美乐比萨,US,stock
+EA,艺电,US,stock
+EOSE,Eos Energy,US,stock
+ERIC,爱立信,US,stock
+FAST,快扣,US,stock
+FHN,第一地平线国家银行,US,stock
+FICO,Fair Isaac,US,stock
+GOOG,谷歌-C,US,stock
+HCA,HCA医疗,US,stock
+HPE,慧与科技,US,stock
+HPQ,惠普,US,stock
+HUM,哈门那,US,stock
+IONQ,IonQ Inc,US,stock
+IREN,IREN Ltd,US,stock
+JOBY,Joby Aviation,US,stock
+KKR,KKR & Co,US,stock
+LAC,Lithium Americas,US,stock
+LAES,SEALSQ Corp,US,stock
+LIN,林德气体,US,stock
+LRCX,泛林集团,US,stock
+MCD,麦当劳,US,stock
+MCHP,微芯科技,US,stock
+MP,MP Materials,US,stock
+MPWR,Monolithic Power Systems,US,stock
+MS,摩根士丹利,US,stock
+NBIS,NEBIUS,US,stock
+NEM,纽曼矿业,US,stock
+NVA,Nova Minerals,US,stock
+NVTS,纳微半导体,US,stock
+OKLO,Oklo Inc,US,stock
+PFE,辉瑞,US,stock
+PLUG,普拉格能源,US,stock
+PNC,PNC金融服务集团,US,stock
+QBTS,D-Wave Quantum,US,stock
+QS,QuantumScape,US,stock
+QUBT,Quantum Computing,US,stock
+RACE,法拉利,US,stock
+RF,地区金融,US,stock
+RGTI,Rigetti Computing,US,stock
+RKLB,Rocket Lab,US,stock
+RKT,Rocket,US,stock
+RR,Richtech Robotics,US,stock
+SHOP,Shopify,US,stock
+SMCI,超微电脑,US,stock
+SMR,NuScale Power,US,stock
+SNDK,SanDisk Corp,US,stock
+SNPS,新思科技,US,stock
+SPOT,Spotify Technology,US,stock
+STX,希捷科技,US,stock
+T,AT&T,US,stock
+TEAM,Atlassian,US,stock
+TEM,Tempus AI,US,stock
+TMQ,Trilogy Metals,US,stock
+TT,Trane技术,US,stock
+UAL,联合大陆航空,US,stock
+UAMY,United States Antimony,US,stock
+USAR,USA Rare Earth,US,stock
+UUUU,Energy Fuels,US,stock
+WELL,Welltower,US,stock
+WULF,TeraWulf,US,stock
+HOOD,Robinhood,US,stock
+LULU,Lululemon Athletica,US,stock
+MSTR,MicroStrategy,US,stock
+APP,Applovin,US,stock
+OPEN,Opendoor Technologies,US,stock
+MU,美光科技,US,stock
+COIN,Coinbase,US,stock
+TSM,台积电,US,stock
+KVUE,Kenvue,US,stock
+GEV,GE Vernova,US,stock
+WDC,西部数据,US,stock
+BA,波音,US,stock
+CLS,Celestica,US,stock
+UBER,优步,US,stock
+SOFI,SoFi Technologies,US,stock
+BMNR,Bitmine Immersion Technologies,US,stock
+SCHW,嘉信理财,US,stock
+WFC,富国银行,US,stock
+MRVL,迈威尔科技,US,stock
+C,花旗集团,US,stock
+CRWV,CoreWeave,US,stock
+ASML,阿斯麦,US,stock
+APH,安费诺,US,stock
+ANET,Arista Networks,US,stock
+SNOW,Snowflake,US,stock
+RDDT,Reddit,US,stock
+SOUN,SoundHound AI,US,stock
+CRCL,Circle,US,stock
+ALAB,Astera Labs,US,stock
+AAL,美国航空,US,stock
+MELI,MercadoLibre,US,stock
+HIMS,Hims & Hers Health,US,stock
+AMAT,应用材料,US,stock
+FIG,Figma Inc,US,stock
+PANW,Palo Alto Networks,US,stock
+INTU,财捷,US,stock
+PDD,拼多多,US,stock
+KLAC,科磊,US,stock
+CRDO,Credo Technology,US,stock
+IOT,Samsara,US,stock
+VST,Vistra Energy,US,stock
+LITE,Lumentum,US,stock
+VRT,Vertiv Holdings,US,stock
+MARA,MARA Holdings,US,stock
+CMG,奇波雷墨西哥烧烤,US,stock
+CRWD,CrowdStrike,US,stock
+CVNA,Carvana,US,stock
+RBLX,Roblox,US,stock
+UNP,联合太平洋,US,stock

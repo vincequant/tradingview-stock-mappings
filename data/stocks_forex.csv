@@ -1,0 +1,11 @@
+ticker,chinese_name,market,category
+EURUSD,欧元美元,FOREX,forex
+GBPUSD,英镑美元,FOREX,forex
+USDJPY,美元日元,FOREX,forex
+USDCHF,美元瑞郎,FOREX,forex
+AUDUSD,澳元美元,FOREX,forex
+USDCAD,美元加元,FOREX,forex
+NZDUSD,纽元美元,FOREX,forex
+EURGBP,欧元英镑,FOREX,forex
+EURJPY,欧元日元,FOREX,forex
+GBPJPY,英镑日元,FOREX,forex
